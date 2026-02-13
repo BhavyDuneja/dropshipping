@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>AI-Powered Calling Agent Proposal</title>
+    <style>
+        body {
+            font-family: 'Calibri', 'Arial', sans-serif;
+            font-size: 11pt;
+            line-height: 1.5;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px;
+            color: #333;
+        }
+        h1 {
+            color: #1a365d;
+            font-size: 24pt;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 10px;
+            margin-top: 40px;
+        }
+        h2 {
+            color: #1e40af;
+            font-size: 16pt;
+            margin-top: 30px;
+            border-left: 4px solid #2563eb;
+            padding-left: 15px;
+        }
+        h3 {
+            color: #1e3a5f;
+            font-size: 13pt;
+            margin-top: 20px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #d1d5db;
+            padding: 10px 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #1e40af;
+            color: white;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f3f4f6;
+        }
+        .highlight-box {
+            background-color: #eff6ff;
+            border: 1px solid #2563eb;
+            border-radius: 8px;
+            padding: 15px 20px;
+            margin: 20px 0;
+        }
+        .warning-box {
+            background-color: #fef3c7;
+            border: 1px solid #f59e0b;
+            border-radius: 8px;
+            padding: 15px 20px;
+            margin: 20px 0;
+        }
+        .success-box {
+            background-color: #d1fae5;
+            border: 1px solid #10b981;
+            border-radius: 8px;
+            padding: 15px 20px;
+            margin: 20px 0;
+        }
+        .cover-page {
+            text-align: center;
+            padding: 100px 0;
+            page-break-after: always;
+        }
+        .cover-page h1 {
+            font-size: 32pt;
+            border: none;
+            color: #1e40af;
+        }
+        .cover-page .subtitle {
+            font-size: 18pt;
+            color: #4b5563;
+            margin-top: 20px;
+        }
+        .cover-page .company {
+            font-size: 14pt;
+            color: #6b7280;
+            margin-top: 60px;
+        }
+        .cover-page .date {
+            font-size: 12pt;
+            color: #9ca3af;
+            margin-top: 20px;
+        }
+        .toc {
+            page-break-after: always;
+        }
+        .toc ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .toc li {
+            padding: 8px 0;
+            border-bottom: 1px dotted #d1d5db;
+        }
+        .flow-diagram {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            padding: 20px;
+            font-family: 'Courier New', monospace;
+            font-size: 10pt;
+            white-space: pre;
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+        .conversation {
+            background-color: #f1f5f9;
+            border-left: 4px solid #2563eb;
+            padding: 15px 20px;
+            margin: 15px 0;
+            font-style: italic;
+        }
+        .conversation strong {
+            color: #1e40af;
+        }
+        .pricing-highlight {
+            background-color: #dbeafe;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin: 20px 0;
+        }
+        .pricing-highlight .amount {
+            font-size: 28pt;
+            font-weight: bold;
+            color: #1e40af;
+        }
+        ul, ol {
+            margin: 10px 0;
+            padding-left: 25px;
+        }
+        li {
+            margin: 5px 0;
+        }
+        .page-break {
+            page-break-before: always;
+        }
+        .footer {
+            text-align: center;
+            color: #9ca3af;
+            font-size: 10pt;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #e5e7eb;
+        }
+    </style>
+</head>
+<body>
+
+<!-- COVER PAGE -->
+<div class="cover-page">
+    <h1>AI-Powered Calling Agent Solution</h1>
+    <div class="subtitle">Proposal for Real Estate Lead Conversion Optimization</div>
+    <div class="company">
+        <strong>Prepared by:</strong><br>
+        Green BackMedia
+    </div>
+    <div class="date">
+        <strong>Date:</strong> February 2026<br>
+        <strong>Version:</strong> 1.0
+    </div>
+</div>
+
+<!-- TABLE OF CONTENTS -->
+<div class="toc">
+    <h1>Table of Contents</h1>
+    <ul>
+        <li><strong>1.</strong> Executive Summary</li>
+        <li><strong>2.</strong> Understanding Your Current Operations</li>
+        <li><strong>3.</strong> Our Solution: AI-Powered Hybrid Calling</li>
+        <li><strong>4.</strong> Key Features</li>
+        <li><strong>5.</strong> Investment & ROI</li>
+        <li><strong>6.</strong> Implementation Plan</li>
+        <li><strong>7.</strong> Pricing</li>
+        <li><strong>8.</strong> Technical Specifications</li>
+        <li><strong>9.</strong> Next Steps</li>
+        <li><strong>Appendix A:</strong> Sample AI Conversations</li>
+        <li><strong>Appendix B:</strong> Dashboard Screenshots</li>
+    </ul>
+</div>
+
+<!-- EXECUTIVE SUMMARY -->
+<h1>1. Executive Summary</h1>
+
+<div class="highlight-box">
+    <p><strong>Transform your lead conversion process</strong> with an AI-powered calling system that works alongside your team. Our solution handles the initial qualification of leads, allowing your sales team to focus exclusively on interested prospects.</p>
+</div>
+
+<h3>Key Benefits at a Glance</h3>
+<table>
+    <tr>
+        <th>Benefit</th>
+        <th>Impact</th>
+    </tr>
+    <tr>
+        <td><strong>Scale Without Hiring</strong></td>
+        <td>Handle 15,000+ calls/day without proportional staff increase</td>
+    </tr>
+    <tr>
+        <td><strong>100% Consistency</strong></td>
+        <td>Every call follows your best practices perfectly</td>
+    </tr>
+    <tr>
+        <td><strong>Focus Your Team</strong></td>
+        <td>Human agents only speak to interested leads</td>
+    </tr>
+    <tr>
+        <td><strong>Complete Visibility</strong></td>
+        <td>Detailed analytics on every conversation</td>
+    </tr>
+    <tr>
+        <td><strong>Quick Launch</strong></td>
+        <td>Live in 4-6 weeks with full support</td>
+    </tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- CURRENT OPERATIONS -->
+<h1>2. Understanding Your Current Operations</h1>
+
+<h2>Current State Analysis</h2>
+<table>
+    <tr>
+        <th>Metric</th>
+        <th>Current Value</th>
+    </tr>
+    <tr>
+        <td>Daily Calls</td>
+        <td>6,000 (600 per agent × 10 agents)</td>
+    </tr>
+    <tr>
+        <td>Monthly Calls</td>
+        <td>~180,000</td>
+    </tr>
+    <tr>
+        <td>Working Hours</td>
+        <td>10:00 AM - 8:00 PM</td>
+    </tr>
+    <tr>
+        <td>Peak Hours</td>
+        <td>11:00-13:30 & 18:00-20:00</td>
+    </tr>
+    <tr>
+        <td>Current Conversion Rate</td>
+        <td>50% (calls to meetings)</td>
+    </tr>
+    <tr>
+        <td>Monthly Staff Cost</td>
+        <td>₹1,50,000</td>
+    </tr>
+    <tr>
+        <td>Average Call Duration</td>
+        <td>30-40 seconds</td>
+    </tr>
+</table>
+
+<h2>Challenges Identified</h2>
+<table>
+    <tr>
+        <th>Challenge</th>
+        <th>Impact</th>
+    </tr>
+    <tr>
+        <td><strong>Limited Scalability</strong></td>
+        <td>Adding capacity requires hiring more staff at linear cost</td>
+    </tr>
+    <tr>
+        <td><strong>Peak Hour Bottleneck</strong></td>
+        <td>Limited agents during high-demand windows</td>
+    </tr>
+    <tr>
+        <td><strong>Inconsistent Quality</strong></td>
+        <td>Call quality varies significantly across agents</td>
+    </tr>
+    <tr>
+        <td><strong>Agent Fatigue</strong></td>
+        <td>600 calls/day leads to burnout and declining performance</td>
+    </tr>
+    <tr>
+        <td><strong>Limited Insights</strong></td>
+        <td>No detailed data on call patterns, objections, or outcomes</td>
+    </tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- OUR SOLUTION -->
+<h1>3. Our Solution: AI-Powered Hybrid Calling</h1>
+
+<div class="highlight-box">
+    <p><strong>The Hybrid Model:</strong> AI handles the initial qualification (15-20 seconds), then seamlessly transfers interested leads to your human agents. Your team focuses only on closing, not screening.</p>
+</div>
+
+<h2>How It Works</h2>
+
+<div class="flow-diagram">
+┌─────────────────────────────────────────────────────────────┐
+│                    LEAD DATABASE                             │
+│                (Your customer data)                          │
+└───────────────────────────┬─────────────────────────────────┘
+                            ▼
+┌─────────────────────────────────────────────────────────────┐
+│                 SMART CALL SCHEDULER                         │
+│    • Prioritizes peak hours automatically                   │
+│    • Optimizes timing for best pickup rates                 │
+│    • Manages retry logic (2 attempts)                       │
+└───────────────────────────┬─────────────────────────────────┘
+                            ▼
+┌─────────────────────────────────────────────────────────────┐
+│                  AI VOICE AGENT CALLS                        │
+│                                                              │
+│    "Hello, am I speaking with [Name]?                       │
+│     This is Ridhima from [Company].                         │
+│     I'm calling about premium properties in [Location]..."  │
+│                                                              │
+│    • Female voice, natural Indian accent                    │
+│    • Hindi + English (switches naturally)                   │
+│    • Warm, professional tone                                │
+└───────────────────────────┬─────────────────────────────────┘
+                            ▼
+              ┌─────────────┴─────────────┐
+              ▼                           ▼
+┌─────────────────────┐     ┌─────────────────────────────────┐
+│   NOT INTERESTED    │     │         INTERESTED              │
+│       (60%)         │     │           (40%)                 │
+│                     │     │                                 │
+│ • Polite goodbye    │     │ • WARM TRANSFER TO HUMAN        │
+│ • Log outcome       │     │ • Agent sees full context       │
+│ • Schedule retry    │     │ • Customer info pre-filled      │
+└─────────────────────┘     └───────────────┬─────────────────┘
+                                            ▼
+                            ┌─────────────────────────────────┐
+                            │       MEETING SCHEDULED         │
+                            │                                 │
+                            │ • Calendar booking confirmed    │
+                            │ • WhatsApp confirmation sent    │
+                            │ • Reminder sequence activated   │
+                            └─────────────────────────────────┘
+</div>
+
+<div class="page-break"></div>
+
+<!-- KEY FEATURES -->
+<h1>4. Key Features</h1>
+
+<h2>4.1 Natural AI Voice Agent</h2>
+<table>
+    <tr>
+        <th>Feature</th>
+        <th>Details</th>
+    </tr>
+    <tr>
+        <td><strong>Languages</strong></td>
+        <td>Hindi + English with authentic Indian accent</td>
+    </tr>
+    <tr>
+        <td><strong>Voice</strong></td>
+        <td>Female, warm, professional (customizable)</td>
+    </tr>
+    <tr>
+        <td><strong>Tone</strong></td>
+        <td>Helpful consultant, not robotic or pushy</td>
+    </tr>
+    <tr>
+        <td><strong>Speed</strong></td>
+        <td>Natural conversational pace</td>
+    </tr>
+    <tr>
+        <td><strong>Name</strong></td>
+        <td>Customizable (e.g., "Ridhima", "Priya")</td>
+    </tr>
+</table>
+
+<h3>Sample Conversation</h3>
+<div class="conversation">
+    <strong>AI:</strong> "Hello, am I speaking with Sharma ji?"<br><br>
+    <strong>Customer:</strong> "Haan, bol rahe hain"<br><br>
+    <strong>AI:</strong> "Namaste Sharma ji, main Ridhima bol rahi hoon Green BackMedia se. Hum premium properties offer kar rahe hain. Kya aapko 2 minute hain?"<br><br>
+    <strong>Customer:</strong> "Haan batao"<br><br>
+    <strong>AI:</strong> "Thank you! Aap konse type ki property dhundh rahe hain - apartment ya villa? Aur aapka budget range kya hai?"
+</div>
+
+<h2>4.2 Smart Lead Qualification</h2>
+<p>AI collects key information during every call:</p>
+<table>
+    <tr>
+        <th>Information</th>
+        <th>How AI Collects</th>
+    </tr>
+    <tr>
+        <td>Interest Level</td>
+        <td>Direct question + tone analysis</td>
+    </tr>
+    <tr>
+        <td>Budget Range</td>
+        <td>"What budget are you looking at?"</td>
+    </tr>
+    <tr>
+        <td>Property Type</td>
+        <td>"2BHK, 3BHK, or villa?"</td>
+    </tr>
+    <tr>
+        <td>Preferred Location</td>
+        <td>"Which area interests you?"</td>
+    </tr>
+    <tr>
+        <td>Timeline</td>
+        <td>"When are you looking to move?"</td>
+    </tr>
+    <tr>
+        <td>Best Contact Time</td>
+        <td>"When can we reach you?"</td>
+    </tr>
+</table>
+
+<h2>4.3 Intelligent Escalation</h2>
+<p><strong>AI transfers to human when:</strong></p>
+<ul>
+    <li>Customer shows genuine interest</li>
+    <li>Question not in knowledge base</li>
+    <li>Customer requests human agent</li>
+    <li>Detects frustration or confusion</li>
+    <li>After 2 unsuccessful clarification attempts</li>
+</ul>
+
+<p><strong>Before transfer, human agent receives:</strong></p>
+<ul>
+    <li>Customer name and phone number</li>
+    <li>Complete conversation transcript</li>
+    <li>Key information collected</li>
+    <li>Suggested properties to discuss</li>
+    <li>Customer sentiment score</li>
+</ul>
+
+<h2>4.4 Real-Time Analytics Dashboard</h2>
+<table>
+    <tr>
+        <th>Metric</th>
+        <th>What You'll See</th>
+    </tr>
+    <tr>
+        <td>Call Volume</td>
+        <td>Daily/weekly/monthly trends</td>
+    </tr>
+    <tr>
+        <td>Conversion Funnel</td>
+        <td>Calls → Interested → Meetings</td>
+    </tr>
+    <tr>
+        <td>AI vs Human</td>
+        <td>Performance comparison</td>
+    </tr>
+    <tr>
+        <td>Peak Hours</td>
+        <td>Best times for pickups</td>
+    </tr>
+    <tr>
+        <td>Common Objections</td>
+        <td>Why leads say no</td>
+    </tr>
+    <tr>
+        <td>Cost per Lead</td>
+        <td>ROI tracking</td>
+    </tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- INVESTMENT & ROI -->
+<h1>5. Investment & ROI</h1>
+
+<h2>Current Cost Structure</h2>
+<table>
+    <tr>
+        <th>Item</th>
+        <th>Monthly Cost</th>
+    </tr>
+    <tr>
+        <td>10 Sales Agents × ₹15,000</td>
+        <td>₹1,50,000</td>
+    </tr>
+    <tr>
+        <td><strong>Total</strong></td>
+        <td><strong>₹1,50,000</strong></td>
+    </tr>
+</table>
+
+<h2>Proposed AI System Cost</h2>
+<table>
+    <tr>
+        <th>Item</th>
+        <th>Monthly Cost</th>
+    </tr>
+    <tr>
+        <td>AI Voice Platform (39,000 minutes)</td>
+        <td>₹45,000 - 55,000</td>
+    </tr>
+    <tr>
+        <td>Telephony (180,000 calls)</td>
+        <td>₹35,000 - 40,000</td>
+    </tr>
+    <tr>
+        <td>Infrastructure & Support</td>
+        <td>₹15,000 - 20,000</td>
+    </tr>
+    <tr>
+        <td>4 Human Agents (interested leads only)</td>
+        <td>₹60,000</td>
+    </tr>
+    <tr>
+        <td><strong>Total</strong></td>
+        <td><strong>₹2,55,000 - 2,75,000</strong></td>
+    </tr>
+</table>
+
+<h2>Value Comparison</h2>
+<table>
+    <tr>
+        <th>Metric</th>
+        <th>Current (Humans Only)</th>
+        <th>With AI System</th>
+    </tr>
+    <tr>
+        <td>Monthly Cost</td>
+        <td>₹1,50,000</td>
+        <td>₹2,55,000 - 2,75,000</td>
+    </tr>
+    <tr>
+        <td>Calls/Day Capacity</td>
+        <td>6,000</td>
+        <td><strong>15,000+</strong></td>
+    </tr>
+    <tr>
+        <td>Peak Hour Handling</td>
+        <td>Limited</td>
+        <td><strong>Unlimited</strong></td>
+    </tr>
+    <tr>
+        <td>Consistency</td>
+        <td>Variable</td>
+        <td><strong>100%</strong></td>
+    </tr>
+    <tr>
+        <td>Human Focus</td>
+        <td>All calls</td>
+        <td><strong>Interested leads only</strong></td>
+    </tr>
+    <tr>
+        <td>Scalability</td>
+        <td>Linear cost increase</td>
+        <td><strong>Marginal cost increase</strong></td>
+    </tr>
+</table>
+
+<div class="success-box">
+    <h3>ROI Potential</h3>
+    <p><strong>If conversion improves by just 5%:</strong></p>
+    <ul>
+        <li>+150 additional meetings per month</li>
+        <li>If 10% convert to sales = +15 deals</li>
+        <li>At ₹50L average property value = ₹7.5 Cr revenue potential</li>
+        <li>At 2% commission = <strong>₹15 Lakhs potential additional earnings</strong></li>
+    </ul>
+</div>
+
+<div class="page-break"></div>
+
+<!-- IMPLEMENTATION PLAN -->
+<h1>6. Implementation Plan</h1>
+
+<h2>Phase 1: Foundation (Weeks 1-2)</h2>
+<table>
+    <tr>
+        <th>Task</th>
+        <th>Deliverable</th>
+    </tr>
+    <tr>
+        <td>Kickoff meeting</td>
+        <td>Requirements confirmed</td>
+    </tr>
+    <tr>
+        <td>Script development</td>
+        <td>AI conversation flows ready</td>
+    </tr>
+    <tr>
+        <td>Knowledge base setup</td>
+        <td>FAQ & property info loaded</td>
+    </tr>
+    <tr>
+        <td>Voice configuration</td>
+        <td>Female Hindi voice configured</td>
+    </tr>
+    <tr>
+        <td>Number setup</td>
+        <td>5-10 calling numbers ready</td>
+    </tr>
+</table>
+
+<h2>Phase 2: Testing (Weeks 3-4)</h2>
+<table>
+    <tr>
+        <th>Task</th>
+        <th>Deliverable</th>
+    </tr>
+    <tr>
+        <td>Internal testing</td>
+        <td>100 test calls completed</td>
+    </tr>
+    <tr>
+        <td>Script refinement</td>
+        <td>Optimized conversation flows</td>
+    </tr>
+    <tr>
+        <td>Agent training</td>
+        <td>Human team ready for transfers</td>
+    </tr>
+    <tr>
+        <td>Dashboard setup</td>
+        <td>Analytics configured</td>
+    </tr>
+</table>
+
+<h2>Phase 3: Pilot (Weeks 5-6)</h2>
+<table>
+    <tr>
+        <th>Task</th>
+        <th>Deliverable</th>
+    </tr>
+    <tr>
+        <td>Limited launch</td>
+        <td>500 calls/day</td>
+    </tr>
+    <tr>
+        <td>Performance monitoring</td>
+        <td>Daily reports</td>
+    </tr>
+    <tr>
+        <td>Continuous optimization</td>
+        <td>Script improvements</td>
+    </tr>
+    <tr>
+        <td>Feedback integration</td>
+        <td>Team inputs incorporated</td>
+    </tr>
+</table>
+
+<h2>Phase 4: Scale (Weeks 7-8)</h2>
+<table>
+    <tr>
+        <th>Task</th>
+        <th>Deliverable</th>
+    </tr>
+    <tr>
+        <td>Full deployment</td>
+        <td>6,000+ calls/day</td>
+    </tr>
+    <tr>
+        <td>Team transition</td>
+        <td>Optimized to 4 agents</td>
+    </tr>
+    <tr>
+        <td>Performance review</td>
+        <td>ROI assessment</td>
+    </tr>
+    <tr>
+        <td>Ongoing optimization</td>
+        <td>Continuous improvements</td>
+    </tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- PRICING OPTIONS -->
+<h1>7. Pricing</h1>
+
+<h2>Usage-Based Model</h2>
+<div class="pricing-highlight">
+    <div class="amount">₹2,25,000 - ₹2,75,000/month</div>
+    <p>Pay only for what you use</p>
+</div>
+
+<h3>Cost Breakdown</h3>
+<table>
+    <tr>
+        <th>Item</th>
+        <th>Monthly Cost</th>
+    </tr>
+    <tr>
+        <td>AI Voice Platform (39,000 minutes)</td>
+        <td>₹45,000 - 55,000</td>
+    </tr>
+    <tr>
+        <td>Telephony (180,000 calls)</td>
+        <td>₹35,000 - 40,000</td>
+    </tr>
+    <tr>
+        <td>Infrastructure & Support</td>
+        <td>₹15,000 - 20,000</td>
+    </tr>
+    <tr>
+        <td>4 Human Agents (interested leads only)</td>
+        <td>₹60,000</td>
+    </tr>
+    <tr>
+        <td>Platform Fee & Management</td>
+        <td>₹70,000 - 1,00,000</td>
+    </tr>
+    <tr>
+        <td><strong>Total Monthly</strong></td>
+        <td><strong>₹2,25,000 - ₹2,75,000</strong></td>
+    </tr>
+</table>
+
+<h3>What's Included</h3>
+<table>
+    <tr>
+        <th>Feature</th>
+        <th>Details</th>
+    </tr>
+    <tr>
+        <td>AI Voice Platform</td>
+        <td>Full voice AI system with Hindi + English</td>
+    </tr>
+    <tr>
+        <td>Telephony</td>
+        <td>Outbound calling, recording, warm transfers</td>
+    </tr>
+    <tr>
+        <td>Dashboard & Analytics</td>
+        <td>Real-time reporting and insights</td>
+    </tr>
+    <tr>
+        <td>Ongoing Optimization</td>
+        <td>Script improvements, A/B testing</td>
+    </tr>
+    <tr>
+        <td>Support</td>
+        <td>Dedicated account manager</td>
+    </tr>
+    <tr>
+        <td>Data Retention</td>
+        <td>1-year call logs and transcripts</td>
+    </tr>
+</table>
+
+<div class="success-box">
+    <h3>Flexible & Transparent</h3>
+    <ul>
+        <li><strong>No annual contracts</strong> - Month-to-month billing</li>
+        <li><strong>Scale up or down</strong> - Adjust based on your needs</li>
+        <li><strong>Transparent pricing</strong> - Pay based on actual usage</li>
+        <li><strong>Lower usage = Lower cost</strong> - Cost decreases if call volume reduces</li>
+    </ul>
+</div>
+
+<div class="warning-box">
+    <h3>Pilot Program Available</h3>
+    <p>Want to test before committing? Start with a 2-week pilot at ₹35,000 (credited toward full deployment).</p>
+</div>
+
+<div class="page-break"></div>
+
+<!-- TECHNICAL SPECS -->
+<h1>8. Technical Specifications</h1>
+
+<h2>System Architecture</h2>
+<div class="flow-diagram">
+┌─────────────────────────────────────────────────────────────┐
+│                    ADMIN DASHBOARD                           │
+│   [Script Editor] [Analytics] [Lead Management] [Reports]   │
+└───────────────────────────┬─────────────────────────────────┘
+                            │
+                            ▼
+┌─────────────────────────────────────────────────────────────┐
+│                  ORCHESTRATION ENGINE                        │
+│           (Call Scheduling, Lead Routing, Analytics)        │
+└───────────────────────────┬─────────────────────────────────┘
+                            │
+        ┌───────────────────┼───────────────────┐
+        ▼                   ▼                   ▼
+┌───────────────┐   ┌───────────────┐   ┌───────────────┐
+│   AI VOICE    │   │  TELEPHONY    │   │  KNOWLEDGE    │
+│   ENGINE      │   │               │   │     BASE      │
+│               │   │               │   │               │
+│ • Speech-to-  │   │ • Outbound    │   │ • FAQs        │
+│   Text        │   │   calls       │   │ • Properties  │
+│ • Text-to-    │   │ • Call        │   │ • Pricing     │
+│   Speech      │   │   recording   │   │ • Locations   │
+│ • LLM (Hindi) │   │ • Transfer    │   │               │
+└───────────────┘   └───────────────┘   └───────────────┘
+                            │
+                            ▼
+┌─────────────────────────────────────────────────────────────┐
+│                      DATA STORAGE                            │
+│   [Call Logs]  [Transcripts]  [Analytics]  [Lead Data]      │
+│                  (1 Year Retention)                          │
+└─────────────────────────────────────────────────────────────┘
+</div>
+
+<h2>Compliance & Security</h2>
+<table>
+    <tr>
+        <th>Requirement</th>
+        <th>How We Handle It</th>
+    </tr>
+    <tr>
+        <td>TRAI Compliance</td>
+        <td>DND scrubbing, calling hours (9 AM - 9 PM)</td>
+    </tr>
+    <tr>
+        <td>Data Privacy</td>
+        <td>Encrypted storage, access controls</td>
+    </tr>
+    <tr>
+        <td>Call Recording</td>
+        <td>Secure storage, 1-year retention</td>
+    </tr>
+    <tr>
+        <td>Opt-out</td>
+        <td>Automatic DND list management</td>
+    </tr>
+    <tr>
+        <td>Caller ID</td>
+        <td>Valid business number displayed</td>
+    </tr>
+</table>
+
+<h2>What We Need From You</h2>
+<table>
+    <tr>
+        <th>Item</th>
+        <th>Purpose</th>
+        <th>Format</th>
+    </tr>
+    <tr>
+        <td>Call Scripts</td>
+        <td>Train AI conversations</td>
+        <td>Word/PDF</td>
+    </tr>
+    <tr>
+        <td>FAQ Document</td>
+        <td>Build knowledge base</td>
+        <td>Word/PDF</td>
+    </tr>
+    <tr>
+        <td>Property Details</td>
+        <td>Answer queries</td>
+        <td>Excel/PDF</td>
+    </tr>
+    <tr>
+        <td>Sample Recordings</td>
+        <td>Voice training (optional)</td>
+        <td>Audio files</td>
+    </tr>
+    <tr>
+        <td>Lead Database Sample</td>
+        <td>Understand data format</td>
+        <td>Excel</td>
+    </tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- NEXT STEPS -->
+<h1>9. Next Steps</h1>
+
+<div class="highlight-box">
+    <h3>Step 1: Discovery Call (30 minutes)</h3>
+    <ul>
+        <li>Discuss your specific requirements</li>
+        <li>Answer your questions</li>
+        <li>Demo the AI voice in action</li>
+    </ul>
+</div>
+
+<div class="highlight-box">
+    <h3>Step 2: Proposal Refinement (1 week)</h3>
+    <ul>
+        <li>Customize based on your feedback</li>
+        <li>Finalize pricing and scope</li>
+    </ul>
+</div>
+
+<div class="highlight-box">
+    <h3>Step 3: Pilot Agreement</h3>
+    <ul>
+        <li>Sign pilot contract</li>
+        <li>Share required materials</li>
+        <li>Begin implementation</li>
+    </ul>
+</div>
+
+<div class="highlight-box">
+    <h3>Step 4: Implementation (4-6 weeks)</h3>
+    <ul>
+        <li>Build and configure system</li>
+        <li>Training and handover</li>
+        <li>Go live!</li>
+    </ul>
+</div>
+
+<div class="page-break"></div>
+
+<!-- WHY CHOOSE US -->
+<h1>Why Choose Us</h1>
+
+<table>
+    <tr>
+        <th>Factor</th>
+        <th>Our Advantage</th>
+    </tr>
+    <tr>
+        <td><strong>India Focus</strong></td>
+        <td>Native Hindi support, authentic Indian accent voices</td>
+    </tr>
+    <tr>
+        <td><strong>Real Estate Experience</strong></td>
+        <td>Pre-built property qualification conversation flows</td>
+    </tr>
+    <tr>
+        <td><strong>Cost Efficiency</strong></td>
+        <td>₹1-2/minute vs ₹4-5 on other platforms</td>
+    </tr>
+    <tr>
+        <td><strong>No Lock-in</strong></td>
+        <td>Month-to-month, no annual contracts required</td>
+    </tr>
+    <tr>
+        <td><strong>Local Support</strong></td>
+        <td>India-based team, IST business hours</td>
+    </tr>
+    <tr>
+        <td><strong>Quick Launch</strong></td>
+        <td>Live in 4-6 weeks with full support</td>
+    </tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- CONTACT -->
+<h1>Contact Information</h1>
+
+<div class="highlight-box" style="text-align: center;">
+    <h2>Himanshu</h2>
+    <p><strong>Green Back Media</strong></p>
+    <p>
+        Phone: +91 8076 350 326<br>
+        Email: contact@greenbackmedia.com
+    </p>
+</div>
+
+<div class="footer">
+    <p><em>This proposal is valid for 30 days from the date of issue.</em></p>
+    <p>© 2026 Green Back Media. All rights reserved.</p>
+</div>
+
+</body>
+</html>
